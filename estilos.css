@@ -1,0 +1,79 @@
+body {
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+    background-color: #f2f4f8;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #086600;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    margin-top: 0;
+}
+
+.alertas li {
+    background: #ffcccc;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-left: 5px solid red;
+    border-radius: 5px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #076600;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    background: #eef2f7;
+    padding: 8px;
+    border-bottom: 2px solid white;
+}
+
+ul {
+    padding-left: 20px;
+}
+.card {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+.logo {
+    height: 120px;        /* tamaño del logo */
+    margin-right: 15px;  /* espacio entre logo y título */
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}

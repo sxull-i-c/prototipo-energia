@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Consumo Energético</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <header>
+        <img src="logo.jpg" class="logo" alt="Logo del sistema">
+        <h1>SISTEMA DE MONITOREO ENERGÉTICO</h1>
+    </header>    
+
+    <section class="contenedor">
+        
+        <!-- Gráfica principal -->
+        <div class="card">
+            <h2>Consumo por Área (kWh)</h2>
+            <canvas id="graficaAreas"></canvas>
+        </div>
+
+        <!-- Gráfica de evolución -->
+        <div class="card">
+            <h2>Consumo diario (últimos 7 días)</h2>
+            <canvas id="graficaDias"></canvas>
+        </div>
+
+        <!-- Alertas -->
+        <div class="card alertas">
+            <h2>Alertas del sistema</h2>
+            <ul id="listaAlertas"></ul>
+        </div>
+
+        <!-- Tabla de equipos -->
+        <div class="card">
+            <h2>Equipos con mayor consumo</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Equipo</th>
+                        <th>Área</th>
+                        <th>Consumo (kWh/mes)</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaEquipos">
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Recomendaciones -->
+        <div class="card">
+            <h2>Recomendaciones</h2>
+            <ul id="listaRecomendaciones"></ul>
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
